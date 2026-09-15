@@ -1,0 +1,88 @@
+ZIQI ZHENG — EDITABLE WEBSITE
+
+This is the source of your current website, with all images and both resume PDFs.
+The design is already complete. You can edit the text, photos, project entries,
+presentations, and styling yourself.
+
+QUICK START ON WINDOWS
+
+1. Right-click the downloaded ZIP and choose Extract All.
+2. Open the extracted folder containing index.html in VS Code.
+3. Open index.html in VS Code to edit your content.
+4. Double-click index.html in File Explorer to view it in your browser.
+5. Save your changes in VS Code, then refresh the browser to see them.
+
+This website has no installation or build step. Keep its files together in the
+same folder. Opening index.html in a browser displays the page; use a text/code
+editor to change it. This copy does not include a click-to-edit admin interface.
+
+WHAT EACH FILE DOES
+
+index.html       Your name, bio, projects, experience, presentations, and links.
+styles.css       Fonts, colors, spacing, and layouts for desktop and mobile.
+assets/          Your project images and diagrams; add your photo here too.
+*.pdf            The two resume downloads linked from the page.
+
+The index.html file is organized into profile, projects, experience, education,
+presentations, and contact sections.
+
+CHANGE THE TEXT
+
+In index.html, search for the sentence you want to change and replace the words.
+Keep surrounding tags such as <p>, </p>, <h3>, and </h3> intact.
+For an ampersand in HTML text, write &amp;.
+
+ADD YOUR PHOTO
+
+1. Put your photo in assets and name it portrait.jpg.
+   Use a real JPEG file; changing a PNG extension to .jpg does not convert it.
+   If you prefer PNG, use portrait.png in both the filename and the code below.
+
+2. In index.html, find the entire block beginning <figure class="portrait">
+   and ending at its next </figure>. Replace that whole block with:
+
+      <figure class="portrait">
+        <img src="assets/portrait.jpg"
+             width="440" height="550"
+             alt="Ziqi Zheng">
+      </figure>
+
+The existing styling fits the image into the reserved portrait area.
+If the crop needs adjustment, edit object-position in the .portrait>img rule
+in styles.css. For example, center 30% keeps more of the upper part visible.
+
+UPDATE PROJECTS
+
+Search for the project title in index.html.
+- The first paragraph describes the project on the main page.
+- The text inside <details> appears when someone selects Project details.
+- The image is controlled by the src="assets/..." value in that article.
+- Keep alt text accurate when replacing an image.
+
+To add a project, copy one complete <article class="project" ...>...</article>
+inside project-list, change its id to a new unique name, then edit its content.
+To remove a project, remove its entire article block.
+
+ADD A CONFERENCE PRESENTATION
+
+Find the Presentations section. Copy its complete presentation-entry article,
+then update the date, event name, and presentation format. You may also add the
+presentation title and a link to a poster or slide PDF.
+
+The current EBRC entry uses June 2026 and “Poster and rapid-fire presentation”.
+Add the formal meeting name and presentation title when you have them ready.
+Keep projects described as ongoing when appropriate. Add a Publications section
+only when you have items to list, using their actual publication status.
+
+REPLACE A RESUME
+
+Replace the corresponding PDF with your new PDF using the same filename.
+If you change the filename, also update every matching href in index.html.
+The PDFs themselves are final-format documents; edit your original Word resumes
+and export new PDFs before replacing them here.
+
+PUBLISH YOUR EDITS
+
+Commit your changed files to the main branch of your GitHub website repository.
+When Pages is configured to deploy from main / (root), it republishes those
+changes automatically. See README.md for the first-time GitHub setup.

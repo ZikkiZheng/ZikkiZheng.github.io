@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="170" viewBox="0 0 240 170" role="img" aria-labelledby="storage-title storage-desc">
+  <title id="storage-title">Donor-heart storage prototype components</title>
+  <desc id="storage-desc">Mains and battery power feed a storage system. Phase-change materials were investigated for temperature control. This is a conceptual diagram.</desc>
+  <defs><marker id="storage-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#7e899a" stroke-width="1.2"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle">
+    <rect x="13" y="8" width="96" height="38" rx="2" fill="#ffffff" stroke="#cdd2da"/>
+    <rect x="131" y="8" width="96" height="38" rx="2" fill="#ffffff" stroke="#cdd2da"/>
+    <text x="61" y="33" fill="#4d5664">Mains</text>
+    <text x="179" y="33" fill="#4d5664">Battery</text>
+    <path d="M61 46V62H179V46M120 62V79" fill="none" stroke="#7e899a" stroke-width="1.2" marker-end="url(#storage-arrow)"/>
+    <rect x="13" y="84" width="214" height="39" rx="2" fill="#eff4fb" stroke="#c5d3e8"/>
+    <text x="120" y="109" fill="#315ba1">Storage system</text>
+    <path d="M120 144V128" stroke="#7e899a" stroke-width="1.2" marker-end="url(#storage-arrow)"/>
+    <text x="120" y="165" fill="#616772" font-size="15">Phase-change materials</text>
+  </g>
+</svg>

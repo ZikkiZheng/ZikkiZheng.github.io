@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="170" viewBox="0 0 240 170" role="img" aria-labelledby="rf-title rf-desc">
+  <title id="rf-title">Radiofrequency modeling workflow</title>
+  <desc id="rf-desc">A conceptual workflow connecting electromagnetic fields, tissue heating, and temperature measurements. This is a schematic, not a simulation result.</desc>
+  <defs><marker id="rf-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8" fill="none" stroke="#7e899a" stroke-width="1.2"/></marker></defs>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle">
+    <rect x="22" y="5" width="196" height="39" rx="2" fill="#eff4fb" stroke="#c5d3e8"/>
+    <text x="120" y="30" fill="#315ba1">RF fields</text>
+    <path d="M120 45V61" stroke="#7e899a" stroke-width="1.2" marker-end="url(#rf-arrow)"/>
+    <rect x="22" y="66" width="196" height="39" rx="2" fill="#f9f2ef" stroke="#e2cec5"/>
+    <text x="120" y="91" fill="#795549">Tissue heating</text>
+    <path d="M120 106V122" stroke="#7e899a" stroke-width="1.2" marker-end="url(#rf-arrow)"/>
+    <rect x="22" y="127" width="196" height="39" rx="2" fill="#ffffff" stroke="#cdd2da"/>
+    <text x="120" y="152" fill="#4d5664">Measurements</text>
+  </g>
+</svg>
