@@ -47,9 +47,14 @@ keep the original outside the public repository. Update the portrait image width
 and height in index.html to match the new file. If you choose another filename,
 update its src in index.html too.
 
-The portrait is shown in full at its natural aspect ratio. Keep width: 100% and
-height: auto in .portrait img in styles.css. Do not add a fixed-height frame,
-object-fit: cover, or zoom. Preview both mobile and desktop layouts after changes.
+The portrait uses its original 4:5 display footprint: up to 370px wide on desktop,
+340px on smaller screens, and 290px on mobile. Keep .portrait-frame at 4:5 and
+.portrait img set to object-fit: contain so the full photo remains visible at its
+natural proportions. Do not use object-fit: cover or zoom. Preview both mobile
+and desktop layouts after changes.
+
+When updating styles.css, change the stylesheet version query in index.html too
+(for example, styles.css?v=2) so visitors load the updated styling.
 
 CONTACT AND CV
 
