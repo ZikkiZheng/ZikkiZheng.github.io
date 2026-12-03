@@ -3,174 +3,233 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ziqi Zheng is a Bioengineering PhD student at Georgia Tech working on mechanistic modeling and scientific machine learning, with experience in medical-device R&D.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Ziqi Zheng | Bioengineering & Computational Modeling</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23102f43'/%3E%3Cpath d='M18 19h28L18 45h28' fill='none' stroke='%23bce7ef' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <meta name="description" content="Zikki Zheng is a Bioengineering PhD student at Georgia Tech connecting mechanistic modeling, scientific machine learning, and cell-free biotechnology.">
+  <meta name="theme-color" content="#f9fafb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zikki Zheng | Computational Bioengineering">
+  <meta property="og:description" content="Mechanistic modeling and scientific machine learning for understanding biological dynamics and guiding experimental design.">
+  <meta property="og:url" content="https://zikkizheng.github.io/">
+  <title>Zikki Zheng | Bioengineering PhD Student, Georgia Tech</title>
+  <link rel="canonical" href="https://zikkizheng.github.io/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3c46'/%3E%3Cpath d='M19 19h26L19 45h26' fill='none' stroke='%23fff' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header page-width">
-    <a class="wordmark" href="#top">Ziqi Zheng</a>
+    <a class="wordmark" href="#top" aria-label="Zikki Zheng, home">Zikki Zheng<span aria-hidden="true">.</span></a>
     <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Background</a>
       <a href="#presentations">Presentations</a>
-      <a href="Ziqi_Zheng_Modeling_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
-  <main id="main" class="page-width">
-    <section class="profile" aria-labelledby="profile-name">
-      <figure class="portrait">
-        <!-- A personal photo can replace this reserved space when supplied. -->
-        <div class="portrait-placeholder" role="img" aria-label="Space reserved for Ziqi's personal photo">
-          <span>Photo to come</span>
-        </div>
-      </figure>
+
+  <main id="main">
+    <section id="about" class="profile page-width" aria-labelledby="profile-name">
       <div class="profile-copy">
-        <h1 id="profile-name">Ziqi Zheng</h1>
-        <p class="affiliation">Bioengineering PhD student · Georgia Tech</p>
-        <p>I build computational models to understand biological systems. I work with Prof. Mark Styczynski on hybrid models that combine differential equations and machine learning.</p>
-        <p>Before Georgia Tech, I worked in medical-device R&D at MicroPort and studied biotechnology at Cambridge. Outside research, I enjoy dance and swimming.</p>
+        <p class="eyebrow">Bioengineering PhD student · Georgia Tech</p>
+        <h1 id="profile-name">Zikki Zheng</h1>
+        <p class="profile-statement">Mechanistic insight.<br>Predictive biology.</p>
+        <p class="profile-intro">I build computational models to understand biological dynamics and guide experimental design.</p>
+        <p>At Georgia Tech, I work with Professor Mark Styczynski, combining differential equations and scientific machine learning to connect biological knowledge with time-course data.</p>
         <div class="profile-links">
-          <a href="mailto:zzheng356@gatech.edu">Email</a>
-          <a href="Ziqi_Zheng_Modeling_Resume.pdf" target="_blank" rel="noopener">Résumé <span class="file-label">PDF</span></a>
+          <a class="button button-primary" href="#research">Explore my research</a>
+          <a class="text-link" href="mailto:zzheng356@gatech.edu">Get in touch</a>
         </div>
-        <p class="availability">Seeking summer 2027 internships in computational modeling and healthcare R&D.</p>
+        <p class="profile-location">Based in Atlanta, Georgia</p>
+      </div>
+
+      <figure class="portrait">
+        <div class="portrait-frame">
+          <img src="portrait.jpg" width="2429" height="3238" alt="Zikki Zheng" fetchpriority="high">
+        </div>
+        <figcaption>Bioengineering · Georgia Institute of Technology</figcaption>
+      </figure>
+    </section>
+
+    <div class="research-context page-width">
+      <p>Computational bioengineering</p>
+      <span aria-hidden="true"></span>
+      <p>Mechanistic modeling</p>
+      <span aria-hidden="true"></span>
+      <p>Scientific machine learning</p>
+    </div>
+
+    <section id="research" class="section page-width" aria-labelledby="research-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Research interests</p>
+          <h2 id="research-title">Understanding dynamics.<br>Informing design.</h2>
+        </div>
+        <p class="section-intro">My doctoral research brings mechanistic insight and data-driven methods together, with a focus on cell-free biological systems.</p>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-project" id="hybrid-modeling">
+          <p class="project-category">Scientific machine learning</p>
+          <h3>Learning missing biological dynamics</h3>
+          <p>I combine mechanistic differential equations with neural networks to learn dynamics that are difficult to describe from first principles. I explore evolutionary model-structure search and sparse equation discovery to build compact, interpretable models.</p>
+          <ul class="method-list" aria-label="Hybrid modeling methods">
+            <li>Universal differential equations</li>
+            <li>PyTorch</li>
+            <li>SINDy</li>
+          </ul>
+        </article>
+
+        <article class="research-project" id="cell-free-modeling">
+          <p class="project-category">Cell-free biotechnology</p>
+          <h3>Connecting mechanisms to gene expression</h3>
+          <p>I build and compare differential equation models to understand how DNA-template processing shapes cell-free gene expression. My work combines time-course data, parameter estimation, and sensitivity analysis to evaluate mechanistic hypotheses and guide follow-up experiments.</p>
+          <ul class="method-list" aria-label="Cell-free modeling methods">
+            <li>ODE modeling</li>
+            <li>Parameter estimation</li>
+            <li>Model comparison</li>
+          </ul>
+        </article>
+
+        <article class="research-project" id="active-learning">
+          <p class="project-category">Experimental design</p>
+          <h3>Choosing informative experiments</h3>
+          <p>I develop predictive models and active-learning approaches to prioritize promising cell-free formulations. By connecting data preparation, surrogate modeling, and Bayesian optimization, I aim to make experimental exploration more efficient and cost-aware.</p>
+          <ul class="method-list" aria-label="Active learning methods">
+            <li>Active learning</li>
+            <li>XGBoost</li>
+            <li>Bayesian optimization</li>
+          </ul>
+        </article>
+
+        <article class="research-project" id="protein-design">
+          <p class="project-category">Computational protein design</p>
+          <h3>Designing molecular tools</h3>
+          <p>I use structure-based design and computational analysis to develop protein-binder candidates for cell-free applications. This work connects molecular design with experimental evaluation in biological systems.</p>
+          <ul class="method-list" aria-label="Protein design tools">
+            <li>BindCraft</li>
+            <li>AlphaFold-Multimer</li>
+            <li>PyMOL</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="toolkit" aria-labelledby="toolkit-title">
+        <h3 id="toolkit-title">Across my work</h3>
+        <p><span>Computing</span> Python · MATLAB · PyTorch</p>
+        <p><span>Modeling &amp; simulation</span> Dynamical systems · Scientific ML · COMSOL</p>
       </div>
     </section>
 
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected projects</h2>
-      <div class="project-list">
-        <article class="project" id="hybrid-modeling">
-          <figure class="project-visual network-preview">
-            <img src="assets/hybrid-network.png" width="621" height="271" alt="A candidate network with a multiplication node and nonlinear transformations connecting x and y to their derivatives.">
-            <figcaption>A candidate network</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p class="project-meta">Georgia Tech · Ongoing research</p>
-            <h3>Learning missing biological dynamics</h3>
-            <p>I develop evolutionary searches for neural network structures inside differential equation models, using systems with known ground truth to test what the learned models can explain.</p>
-            <details>
-              <summary>Project details</summary>
-              <div class="project-detail">
-                <p><strong>My work.</strong> I implemented network evolution and weight refinement in Python and PyTorch, then examined linear, nonlinear, and mixed missing dynamics in Lotka–Volterra models.</p>
-                <figure class="result-figure">
-                  <img src="assets/hybrid-trajectory.png" width="433" height="379" loading="lazy" alt="Representative Lotka–Volterra trajectory fit with prey and predator populations plotted over time.">
-                  <figcaption>A representative exploratory trajectory fit, from my September 2026 research slides.</figcaption>
-                </figure>
-                <p><strong>Current status.</strong> Some candidate structures produce useful fits. I am testing whether their apparent dependencies are meaningful through matched baselines, repeated runs, independent initial conditions, and functional checks. A good fit alone does not establish mechanism recovery.</p>
-                <p class="methods">Python · PyTorch · Differential equations · Evolutionary optimization</p>
-              </div>
-            </details>
-          </div>
-        </article>
+    <section id="experience" class="background-section" aria-labelledby="experience-title">
+      <div class="page-width">
+        <p class="eyebrow">Background</p>
+        <h2 id="experience-title">A perspective across disciplines.</h2>
+        <p class="background-intro">My path spans chemical engineering, biotechnology, and medical-device R&amp;D. I bring that perspective to research that connects computational predictions with experimental questions.</p>
 
-        <article class="project" id="medical-devices">
-          <figure class="project-visual diagram-preview">
-            <img src="assets/rf-workflow.svg" width="240" height="170" alt="Conceptual workflow: radiofrequency fields lead to tissue heating, which is evaluated with temperature measurements.">
-            <figcaption>Modeling workflow</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p class="project-meta">MicroPort · Medical-device R&D</p>
-            <h3>Modeling tissue heating in radiofrequency treatment</h3>
-            <p>I built COMSOL models of electromagnetic fields and tissue temperatures, designed porcine experiments to measure temperature gradients, and coordinated clinical projects across three hospitals.</p>
-            <details>
-              <summary>Project details</summary>
-              <div class="project-detail">
-                <p><strong>The question.</strong> How does radiofrequency energy translate into spatial patterns of tissue heating, and how can those predictions be evaluated experimentally?</p>
-                <p><strong>My work.</strong> I combined computational modeling and experimental design with clinical protocol development, investigator communication, site coordination, monitoring, and standard operating procedures.</p>
-                <p class="methods">COMSOL · Electromagnetics · Heat transfer · Experimental design</p>
-              </div>
-            </details>
+        <div class="background-grid">
+          <div>
+            <h3 class="column-title">Experience &amp; community</h3>
+            <ol class="history-list">
+              <li>
+                <p class="entry-date">2025–present</p>
+                <h4>Georgia Institute of Technology</h4>
+                <p class="entry-role">Graduate Researcher · Styczynski Lab</p>
+                <p>Mechanistic modeling and scientific machine learning for biological systems, advised by Professor Mark Styczynski.</p>
+              </li>
+              <li id="medical-devices">
+                <p class="entry-date">2022–2024</p>
+                <h4>MicroPort Scientific Corporation</h4>
+                <p class="entry-role">Clinical Research and R&amp;D Associate</p>
+                <p>Combined COMSOL simulations of radiofrequency tissue heating with experimental design and clinical project coordination.</p>
+              </li>
+              <li>
+                <p class="entry-date">2021–2024</p>
+                <h4>Forward with Her</h4>
+                <p class="entry-role">Personnel and Operations Coordinator</p>
+                <p>Organized mentorship and networking programs supporting Chinese women in STEM worldwide.</p>
+              </li>
+            </ol>
           </div>
-        </article>
 
-        <article class="project" id="microcapsules">
-          <figure class="project-visual microscopy-preview">
-            <img src="assets/microcapsules.png" width="755" height="373" alt="Electron microscopy of intact and ruptured multicore silica microcapsules; scale bars are 2 micrometres.">
-            <figcaption>Inside a microcapsule</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p class="project-meta">University of Cambridge · MPhil research</p>
-            <h3>Multicore microcapsules for controlled release</h3>
-            <p>I studied how double-emulsion conditions affect capsule size, internal structure, and release, and developed a preparation protocol to incorporate antimicrobial ingredients.</p>
-            <details>
-              <summary>Project details</summary>
-              <div class="project-detail">
-                <p><strong>My work.</strong> Under Prof. Alex Routh, I prepared and characterized microcapsules, examined how formulation and processing affect their structure, and studied release behavior.</p>
-                <figure class="result-figure wide-figure">
-                  <img src="assets/microcapsules.png" width="755" height="373" loading="lazy" alt="An intact silica particle beside a ruptured particle exposing its inner cores; both panels show 2 micrometre scale bars.">
-                  <figcaption>Scanning transmission electron microscopy. Left: intact particle. Right: ruptured shell exposing inner cores. Figure 4 from the project manuscript.</figcaption>
-                </figure>
-                <p class="methods">Emulsion processing · Microscopy · Interfacial characterization · Release studies</p>
-              </div>
+          <div class="education-column" aria-labelledby="education-title">
+            <h3 id="education-title" class="column-title">Education</h3>
+            <ol class="history-list education-list">
+              <li>
+                <p class="entry-date">2024–present · Expected 2029</p>
+                <h4>Georgia Institute of Technology</h4>
+                <p class="entry-role">PhD in Bioengineering</p>
+                <p>Atlanta, Georgia</p>
+              </li>
+              <li>
+                <p class="entry-date">2022</p>
+                <h4>University of Cambridge</h4>
+                <p class="entry-role">MPhil in Biotechnology</p>
+                <p>Cambridge, United Kingdom</p>
+              </li>
+              <li>
+                <p class="entry-date">2021</p>
+                <h4>McGill University</h4>
+                <p class="entry-role">BEng in Chemical Engineering</p>
+                <p>Montréal, Canada</p>
+              </li>
+            </ol>
+            <p class="honors-note"><strong>Selected honor</strong> British Association Medal, McGill University</p>
+            <details class="earlier-research">
+              <summary>Earlier research at Cambridge</summary>
+              <p>My MPhil research explored multicore microcapsules for controlled release. I also contributed to a donor-heart storage prototype, investigating power continuity and thermal control.</p>
             </details>
           </div>
-        </article>
-
-        <article class="project" id="organ-storage">
-          <figure class="project-visual diagram-preview">
-            <img src="assets/storage-workflow.svg" width="240" height="170" alt="Conceptual prototype: mains and battery power feed the storage system, with phase-change materials investigated for temperature control.">
-            <figcaption>Prototype components</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p class="project-meta">University of Cambridge · Biotechnology project</p>
-            <h3>A storage-container prototype for donor hearts</h3>
-            <p>I contributed to a first-generation prototype, focusing on switching between mains and battery power and investigating phase-change materials for temperature control.</p>
-            <details>
-              <summary>Project details</summary>
-              <div class="project-detail">
-                <p><strong>My work.</strong> I contributed to prototype design and testing, developed an uninterruptible power-supply design, and investigated materials that could support temperature control during storage.</p>
-                <p class="methods">Prototyping · Thermal control · Power systems</p>
-              </div>
-            </details>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <section id="experience" class="section background-section" aria-labelledby="experience-title">
-      <div class="background-column">
-        <h2 id="experience-title">Experience</h2>
-        <ol class="history-list">
-          <li><p class="entry-date">2025–present</p><h3>Georgia Institute of Technology</h3><p>Graduate Researcher · Styczynski Lab</p></li>
-          <li><p class="entry-date">2022–2024</p><h3>Shanghai MicroPort Medical</h3><p>Research Associate & Clinical Project Manager</p></li>
-          <li><p class="entry-date">2021–2022</p><h3>University of Cambridge</h3><p>Graduate Researcher · Routh Group</p></li>
-          <li><p class="entry-date">2019–2020</p><h3>McGill University</h3><p>Undergraduate Researcher · Dorval Courchesne Lab</p></li>
-        </ol>
+    <section id="presentations" class="section presentations-section page-width" aria-labelledby="presentations-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Sharing my work</p>
+          <h2 id="presentations-title">Selected presentations</h2>
+        </div>
       </div>
-      <div class="background-column">
-        <h2 id="education-title">Education</h2>
-        <ol class="history-list">
-          <li><p class="entry-date">Expected 2029</p><h3>Georgia Institute of Technology</h3><p>PhD, Bioengineering</p></li>
-          <li><p class="entry-date">2022</p><h3>University of Cambridge</h3><p>MPhil, Biotechnology</p></li>
-          <li><p class="entry-date">2021</p><h3>McGill University</h3><p>BEng, Chemical Engineering</p></li>
-        </ol>
-        <p class="community-note">I also supported mentorship and networking programs for Chinese women in STEM through <strong>Forward with Her</strong>.</p>
-      </div>
+      <ol class="presentation-list">
+        <li class="presentation-entry">
+          <p class="entry-date">June 2026</p>
+          <div>
+            <p class="presentation-format">EBRC · Poster presentation</p>
+            <h3>Toward Predictive Design of Cell-Free Genetic Systems Using Hybrid Modeling</h3>
+          </div>
+        </li>
+        <li class="presentation-entry">
+          <p class="entry-date">May 2025</p>
+          <div>
+            <p class="presentation-format">EBRC · Poster presentation</p>
+            <h3>Modeling and Optimization of Linear Expression Template Stability in <i>E. coli</i>-Based Cell-Free System</h3>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <section id="presentations" class="section presentations-section" aria-labelledby="presentations-title">
-      <h2 id="presentations-title">Presentations</h2>
-      <article class="presentation-entry">
-        <p class="entry-date">June 2026</p>
-        <div><h3>EBRC</h3><p>Poster and rapid-fire presentation</p></div>
-      </article>
-    </section>
-
-    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <a class="contact-email" href="mailto:zzheng356@gatech.edu">zzheng356@gatech.edu</a>
-      <div class="resume-options">
-        <span>Résumé:</span>
-        <a href="Ziqi_Zheng_Modeling_Resume.pdf" target="_blank" rel="noopener">Modeling & scientific ML <span class="file-label">PDF</span></a>
-        <a href="Ziqi_Zheng_Medical_Device_Resume.pdf" target="_blank" rel="noopener">Medical-device R&D <span class="file-label">PDF</span></a>
+    <section id="contact" class="contact-section page-width" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="contact-copy">
+          <p class="eyebrow">Get in touch</p>
+          <h2 id="contact-title">Let’s connect.</h2>
+          <p>I welcome conversations about computational modeling, scientific machine learning, and biotechnology R&amp;D.</p>
+          <p class="availability">Open to research collaborations and summer 2027 internships.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-email" href="mailto:zzheng356@gatech.edu">zzheng356@gatech.edu</a>
+          <div class="contact-secondary">
+            <a href="https://github.com/ZikkiZheng" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="mailto:zzheng356@gatech.edu?subject=CV%20request">Request my CV</a>
+          </div>
+          <p>Georgia Tech · Atlanta, Georgia</p>
+        </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer page-width"><span>© 2026 Ziqi Zheng · Atlanta, Georgia</span><a href="#top">Back to top</a></footer>
+
+  <footer class="site-footer page-width">
+    <span>© 2026 Zikki Zheng</span>
+    <a href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

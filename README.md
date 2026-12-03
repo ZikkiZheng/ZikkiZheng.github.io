@@ -1,41 +1,31 @@
-# Ziqi Zheng — personal website
+﻿# Zikki Zheng — personal website
 
-A personal portfolio for bioengineering research, computational modeling, and medical-device R&D.
+A professional website for a Georgia Tech Bioengineering PhD student working on mechanistic modeling, scientific machine learning, and cell-free biotechnology.
 
-## Edit your website
+## Edit and preview
 
-Open `index.html` in GitHub and select the pencil icon. Change the text and choose **Commit changes** to save it to `main`. GitHub Pages will publish the updated website automatically.
+- `index.html` contains the biography, research, experience and education, presentations, and contact links.
+- `styles.css` controls typography, colors, spacing, and responsive layouts.
+- `portrait.jpg` is the profile photo, stored beside `index.html`.
+- `assets/` contains website illustrations and retained project materials.
+- `EDITING.txt` provides content-editing instructions.
 
-| File | What to change |
-| --- | --- |
-| `index.html` | Biography, projects, experience, education, presentations, and links |
-| `styles.css` | Fonts, colors, spacing, and mobile layout |
-| `assets/` | Project figures and your personal photo |
-| `EDITING.txt` | Step-by-step photo, project, and résumé instructions |
-| The two PDF files | Résumé downloads; replace with new PDFs using the same filenames |
+There is no installation or build step. Open `index.html` in a browser, edit the files in a text editor, and refresh to preview changes. Keep the files together. If Python is installed, an optional local server can be started with `python -m http.server 8000` from this folder; open `http://localhost:8000` to preview it.
 
-To add your photo, upload it to `assets/` and follow the replacement code in `EDITING.txt`. The portrait space is ready for it.
+The page sections are `#about`, `#research`, `#experience` (including education), `#presentations`, and `#contact`. Research covers hybrid mechanistic and machine learning models, cell-free mechanistic modeling, active learning, and computational protein design.
 
-There is no installation or build step. To work locally, download the repository ZIP, extract it, and open `index.html` in a browser to preview it. Use VS Code or another text editor to edit the files. Keep the files and folders together.
+## Publish with GitHub Pages
 
-## GitHub Pages settings
+This repository is `ZikkiZheng/ZikkiZheng.github.io`; its website address is `https://zikkizheng.github.io/`.
 
-Under **Settings → Pages**, use **Deploy from a branch → main → /(root)**. The `.nojekyll` file publishes these finished static files without Jekyll processing.
+For branch-based publishing, use **Settings → Pages → Deploy from a branch → main → /(root)**. Commit and push reviewed changes to that publishing branch. GitHub Pages then republishes the static files. The `.nojekyll` file disables Jekyll processing.
 
-The Pages settings screen shows the current website address. For the root address `https://zikkki.github.io/`, the repository must be named exactly `zikkki.github.io`, matching the account `Zikkki` (three k’s). All site asset links are relative, so they work at either a project address or the root address.
+## Public content
 
-The site, its source files, and its included PDFs are public.
+The website uses high-level research descriptions and offers a CV by email request instead of a full résumé download. Keep phone numbers, detailed unpublished results, quantitative performance claims, and private CV files out of the public source and assets. Check new poster, slide, and PDF links before publishing.
 
-## Résumé PDFs
-
-Edit the original Word résumé and export a new PDF, then replace the corresponding PDF here. If you rename a PDF, update each matching link in `index.html`.
-
-## Documentation
-
-- [Edit files on GitHub](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
-- [Choose the Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-- [Create a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+Removing files from the current site does not remove earlier copies from Git history, prior deployments, or external caches. Previously published material may still be accessible.
 
 ## Content and attribution
 
-The microscopy and network figures are from Ziqi’s supplied research materials. The radiofrequency and storage diagrams illustrate project concepts; they are not simulation results. No open-source license is applied to the research materials or personal content by this export.
+Retained Cambridge microscopy and project assets remain in `assets/`. Their presence does not imply they are displayed on the current page. Research materials and personal content are not granted an open-source license by this repository.

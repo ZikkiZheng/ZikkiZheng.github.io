@@ -1,88 +1,78 @@
-ZIQI ZHENG — EDITABLE WEBSITE
+﻿ZIKKI ZHENG — WEBSITE EDITING GUIDE
 
-This is the source of your current website, with all images and both resume PDFs.
-The design is already complete. You can edit the text, photos, project entries,
-presentations, and styling yourself.
+QUICK START
 
-QUICK START ON WINDOWS
+1. Open the folder containing index.html in a text editor such as VS Code.
+2. Open index.html in your browser.
+3. Edit and save the source, then refresh the browser to preview it.
 
-1. Right-click the downloaded ZIP and choose Extract All.
-2. Open the extracted folder containing index.html in VS Code.
-3. Open index.html in VS Code to edit your content.
-4. Double-click index.html in File Explorer to view it in your browser.
-5. Save your changes in VS Code, then refresh the browser to see them.
+There is no installation or build step. Keep index.html, styles.css, portrait.jpg,
+and assets/ together. If Python is installed, optionally run
+python -m http.server 8000 from this folder and visit http://localhost:8000.
+The site has no click-to-edit admin interface.
 
-This website has no installation or build step. Keep its files together in the
-same folder. Opening index.html in a browser displays the page; use a text/code
-editor to change it. This copy does not include a click-to-edit admin interface.
+FIND THE CONTENT
 
-WHAT EACH FILE DOES
+index.html       Biography, research, experience, education, and contact links.
+styles.css       Typography, colors, spacing, and desktop/mobile layouts.
+portrait.jpg     Your profile photo, stored beside index.html.
+assets/          Website illustrations and retained project materials.
 
-index.html       Your name, bio, projects, experience, presentations, and links.
-styles.css       Fonts, colors, spacing, and layouts for desktop and mobile.
-assets/          Your project images and diagrams; add your photo here too.
-*.pdf            The two resume downloads linked from the page.
-
-The index.html file is organized into profile, projects, experience, education,
-presentations, and contact sections.
+Search index.html for these section IDs:
+- about: name, affiliation, introduction, and research focus.
+- research: hybrid modeling, cell-free modeling, active learning, protein design.
+- experience: professional experience and education.
+- presentations: conference dates, poster titles, and events.
+- contact: academic email, GitHub, and an email request for a CV.
 
 CHANGE THE TEXT
 
-In index.html, search for the sentence you want to change and replace the words.
-Keep surrounding tags such as <p>, </p>, <h3>, and </h3> intact.
-For an ampersand in HTML text, write &amp;.
+Search for the sentence or title you want to change and replace the words.
+Keep surrounding HTML tags intact. Write &amp; for an ampersand in HTML text.
+Keep section IDs consistent with the navigation links. When editing research,
+describe the question, methods, and purpose in language a potential collaborator
+can understand. Keep ongoing work identified as ongoing.
 
-ADD YOUR PHOTO
+UPDATE PRESENTATIONS
 
-1. Put your photo in assets and name it portrait.jpg.
-   Use a real JPEG file; changing a PNG extension to .jpg does not convert it.
-   If you prefer PNG, use portrait.png in both the filename and the code below.
+Find the presentations section and copy a complete existing presentation entry.
+Update its date, event, title, and format. Verify all details against your records.
+Only add poster or slide links after checking their contents for public release.
 
-2. In index.html, find the entire block beginning <figure class="portrait">
-   and ending at its next </figure>. Replace that whole block with:
+REPLACE YOUR PHOTO
 
-      <figure class="portrait">
-        <img src="assets/portrait.jpg"
-             width="440" height="550"
-             alt="Ziqi Zheng">
-      </figure>
+Replace portrait.jpg beside index.html with your new JPEG using the same filename.
+Export a web-ready copy without location or other private photo metadata, and
+keep the original outside the public repository. Update the portrait image width
+and height in index.html to match the new file. If you choose another filename,
+update its src in index.html too.
 
-The existing styling fits the image into the reserved portrait area.
-If the crop needs adjustment, edit object-position in the .portrait>img rule
-in styles.css. For example, center 30% keeps more of the upper part visible.
+To adjust the crop, find .portrait img in styles.css. Change object-position to
+move the image within its frame, and transform-origin to set the focal point of
+the zoom. Reduce transform: scale(1.65) for a wider view. Preview both narrow
+mobile and desktop layouts after making changes.
 
-UPDATE PROJECTS
+CONTACT AND CV
 
-Search for the project title in index.html.
-- The first paragraph describes the project on the main page.
-- The text inside <details> appears when someone selects Project details.
-- The image is controlled by the src="assets/..." value in that article.
-- Keep alt text accurate when replacing an image.
+Keep the academic email and GitHub links current. The CV link opens an email
+request; it does not download a file. Keep full CVs and private résumé source
+files outside this public repository.
 
-To add a project, copy one complete <article class="project" ...>...</article>
-inside project-list, change its id to a new unique name, then edit its content.
-To remove a project, remove its entire article block.
+CHECK BEFORE PUBLISHING
 
-ADD A CONFERENCE PRESENTATION
+- Review the page on a narrow mobile window and a desktop window.
+- Check navigation, email links, and any external links.
+- Keep phone numbers, unpublished figures, and detailed quantitative results out
+  of the public page, source files, and linked downloads.
+- Do not delete retained Cambridge image assets unless intentionally retiring
+  those source materials.
 
-Find the Presentations section. Copy its complete presentation-entry article,
-then update the date, event name, and presentation format. You may also add the
-presentation title and a link to a poster or slide PDF.
-
-The current EBRC entry uses June 2026 and “Poster and rapid-fire presentation”.
-Add the formal meeting name and presentation title when you have them ready.
-Keep projects described as ongoing when appropriate. Add a Publications section
-only when you have items to list, using their actual publication status.
-
-REPLACE A RESUME
-
-Replace the corresponding PDF with your new PDF using the same filename.
-If you change the filename, also update every matching href in index.html.
-The PDFs themselves are final-format documents; edit your original Word resumes
-and export new PDFs before replacing them here.
+Deleting a current file does not erase it from Git history, earlier deployments,
+or external caches. Previously published copies may remain accessible.
 
 PUBLISH YOUR EDITS
 
-Commit your changed files to the main branch of your GitHub website repository.
-When Pages is configured to deploy from main / (root), it republishes those
-changes automatically. See README.md for the first-time GitHub setup.
+Commit and push reviewed changes to the GitHub Pages publishing branch of
+ZikkiZheng/ZikkiZheng.github.io. When Pages uses main / (root), pushing to main
+triggers publication at https://zikkizheng.github.io/.
+See README.md for the publishing settings.
