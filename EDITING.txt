@@ -23,7 +23,7 @@ Search index.html for these section IDs:
 - research: hybrid modeling, cell-free modeling, active learning, protein design.
 - experience: professional experience and education.
 - presentations: conference dates, poster titles, and events.
-- contact: academic email, GitHub, and an email request for a CV.
+- contact: academic email and an email request for a CV.
 
 CHANGE THE TEXT
 
@@ -47,14 +47,13 @@ keep the original outside the public repository. Update the portrait image width
 and height in index.html to match the new file. If you choose another filename,
 update its src in index.html too.
 
-To adjust the crop, find .portrait img in styles.css. Change object-position to
-move the image within its frame, and transform-origin to set the focal point of
-the zoom. Reduce transform: scale(1.65) for a wider view. Preview both narrow
-mobile and desktop layouts after making changes.
+The portrait is shown in full at its natural aspect ratio. Keep width: 100% and
+height: auto in .portrait img in styles.css. Do not add a fixed-height frame,
+object-fit: cover, or zoom. Preview both mobile and desktop layouts after changes.
 
 CONTACT AND CV
 
-Keep the academic email and GitHub links current. The CV link opens an email
+Keep the academic email links current. The CV link opens an email
 request; it does not download a file. Keep full CVs and private résumé source
 files outside this public repository.
 

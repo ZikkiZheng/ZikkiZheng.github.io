@@ -33,7 +33,6 @@ img { display: block; max-width: 100%; height: auto; }
 
 .profile { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; gap: 64px; padding-top: 57px; padding-bottom: 63px; }
 .profile h1 { margin-top: 18px; font: 400 clamp(3.4rem, 6vw, 4.8rem)/1.07 var(--serif); letter-spacing: -.045em; }
-.profile-statement { font: 400 1.95rem/1.25 var(--serif); letter-spacing: -.02em; margin-top: 22px; }
 .profile-intro { font-size: 1.125rem; line-height: 1.65; margin-top: 23px; }
 .profile-copy > p:not([class]) { color: var(--muted); margin-top: 14px; max-width: 515px; }
 .profile-links { display: flex; align-items: center; flex-wrap: wrap; gap: 15px 25px; margin-top: 28px; }
@@ -43,11 +42,8 @@ img { display: block; max-width: 100%; height: auto; }
 .text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: .9375rem; }
 .profile-location { margin-top: 22px; color: var(--muted); font-size: .875rem; }
 .portrait { width: 100%; max-width: 370px; justify-self: end; }
-.portrait-frame { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 12px; background: var(--soft); }
-.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 66%; transform: scale(1.65); transform-origin: 22% 68%; }
+.portrait img { width: 100%; height: auto; }
 .portrait figcaption { margin-top: 13px; color: var(--muted); font-size: .875rem; text-align: center; }
-.research-context { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px; border-block: 1px solid var(--line); padding-block: 20px; color: var(--muted); font-size: .875rem; }
-.research-context > span { width: 4px; height: 4px; border-radius: 50%; background: #9fb7bc; }
 
 .section { padding-top: 77px; padding-bottom: 74px; scroll-margin-top: 22px; }
 h2 { font: 400 2.65rem/1.18 var(--serif); letter-spacing: -.03em; }
@@ -115,8 +111,6 @@ h2 { font: 400 2.65rem/1.18 var(--serif); letter-spacing: -.03em; }
   .profile { gap: 34px; }
   .profile .eyebrow { max-width: 300px; }
   .research-grid { column-gap: 36px; }
-  .research-context { justify-content: center; gap: 12px 25px; }
-  .research-context > span { display: none; }
   .background-grid { gap: 40px; }
   .education-column { padding-left: 30px; }
   .contact-panel { gap: 30px; padding: 36px 30px; }
@@ -153,12 +147,9 @@ h2 { font: 400 2.65rem/1.18 var(--serif); letter-spacing: -.03em; }
   .profile { padding-top: 28px; padding-bottom: 37px; }
   .profile .eyebrow { font-size: .8125rem; letter-spacing: .05em; }
   .profile h1 { font-size: 3.5rem; margin-top: 15px; }
-  .profile-statement { font-size: 1.8rem; margin-top: 18px; }
   .profile-intro { font-size: 1.0625rem; }
   .portrait { width: min(100%, 290px); }
   .portrait figcaption { font-size: .8125rem; }
-  .research-context { align-items: flex-start; justify-content: flex-start; gap: 5px; padding-block: 16px; }
-  .research-context p { flex-basis: 100%; }
   .section { padding-top: 49px; padding-bottom: 47px; }
   h2 { font-size: 2.1rem; }
   .research-grid { grid-template-columns: 1fr; row-gap: 29px; }
@@ -191,10 +182,9 @@ h2 { font: 400 2.65rem/1.18 var(--serif); letter-spacing: -.03em; }
 @media print {
   body { background: #fff; color: #111; font-size: 10pt; }
   .page-width { max-width: none; width: 100%; padding-inline: 0; }
-  .site-header, .skip-link, .profile-links, .portrait, .research-context, .site-footer, .earlier-research, .contact-secondary { display: none; }
+  .site-header, .skip-link, .profile-links, .portrait, .site-footer, .earlier-research, .contact-secondary { display: none; }
   .profile { display: block; padding-block: 0 20px; }
   .profile h1 { font-size: 32pt; }
-  .profile-statement { font-size: 18pt; }
   h2 { font-size: 22pt; }
   .section, .background-section { padding-block: 24px; }
   .section-heading { margin-bottom: 20px; }
